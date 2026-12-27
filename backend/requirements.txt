@@ -1,0 +1,10 @@
+fastapi==0.168.5
+uvicorn==0.58.0
+pymongo==4.20.3
+python-dotenv==1.2.5
+email-validator==2.4.0
+pwdlib[argon2]==0.4.2
+mcp==2.4.1
+httpx==0.29.0
+mongomock==4.3.0
+pytest==9.2.0
